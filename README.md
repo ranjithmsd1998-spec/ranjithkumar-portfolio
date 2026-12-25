@@ -1,16 +1,38 @@
-# React + Vite
+# Ranjithkumar M — Premium Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React + Vite portfolio with a premium dark navy / neon-purple visual theme.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Open the local URL printed by Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Production build
 
-## Expanding the ESLint configuration
+```bash
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Add your own assets
+
+1. Add your profile photo as `public/profile.jpg`.
+2. In `src/App.jsx`, replace the `portrait-placeholder` block inside `.hero-visual` with:
+   ```jsx
+   <img className="profile-photo" src="/profile.jpg" alt="Ranjithkumar M" />
+   ```
+3. Add your latest resume PDF at:
+   `public/Ranjithkumar_Senior_Software_Developer.pdf`
+   The Download Resume links are already configured for this filename.
+
+## Customize
+
+- Main colors and responsive styling: `src/App.css`
+- Portfolio content: `src/App.jsx`
+- Page metadata: `index.html`
+
+The project does not include a fabricated profile photo or resume. Add your own files before publishing.
